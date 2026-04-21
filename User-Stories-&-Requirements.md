@@ -2,7 +2,7 @@
 
 As a restaurant worker, I want to see extracted reservation details from emails, so that I can quickly understand the request.
 
-### Requirements:
+**Requirements:**
 
 * System must extract reservation details (date, time, guests, name)
 * System must display extracted data in the UI
@@ -12,7 +12,7 @@ As a restaurant worker, I want to see extracted reservation details from emails,
 ## User Story 2
 As a restaurant worker, I want to send a confirmation reply, so that I can respond quickly.
 
-### Requirements:
+** Requirements:**
 
 * System must generate a confirmation email
 * System must allow editing before sending
@@ -23,7 +23,7 @@ As a restaurant worker, I want to send a confirmation reply, so that I can respo
 
 As a restaurant worker, I want to send a “no availability” reply, so that I can handle fully booked situations.
 
-### Requirements:
+**Requirements:**
 
 * System must generate a “no availability” reply
 * System must allow editing
@@ -33,7 +33,7 @@ As a restaurant worker, I want to send a “no availability” reply, so that I 
 
 As a restaurant worker, I want to review availability manually, so that I avoid incorrect bookings.
 
-### Requirements:
+**Requirements:**
 
 * System must not automatically confirm reservations
 * System must require user action before sending a reply
