@@ -12,7 +12,7 @@ As a restaurant worker, I want to see extracted reservation details from emails,
 ## User Story 2
 As a restaurant worker, I want to send a confirmation reply, so that I can respond quickly.
 
-** Requirements:**
+**Requirements:**
 
 * System must generate a confirmation email
 * System must allow editing before sending
