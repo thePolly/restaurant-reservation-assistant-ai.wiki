@@ -1,8 +1,5 @@
-
-
-<img width="1000" height="1225" alt="Manual processing of reservation emails-7" src="https://github.com/user-attachments/assets/61b3da62-0e4b-4c47-91ee-0dfba27da89b" />
-
+<img width="717" height="853" alt="image" src="https://github.com/user-attachments/assets/e22eac9a-6db4-466e-9d84-9c42796f733d" />
 
 ***
 
-[Link](https://github.com/user-attachments/assets/61b3da62-0e4b-4c47-91ee-0dfba27da89b)
+[Link to the Lean Canvas in high resolution](https://github.com/thePolly/restaurant-reservation-assistant-ai/blob/main/Manual%20processing%20of%20reservation%20emails.pdf)
