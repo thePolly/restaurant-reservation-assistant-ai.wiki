@@ -1,2 +1,3 @@
-<img width="1920" height="1080" alt="Manual processing of reservation emails-2" src="https://github.com/user-attachments/assets/f1dd401f-8011-4933-95ba-a2701b91c029" />
 
+
+<img width="1920" height="1080" alt="Manual processing of reservation emails-3" src="https://github.com/user-attachments/assets/ac208cd5-f222-4f55-b0a9-d8859e8c6f5c" />
