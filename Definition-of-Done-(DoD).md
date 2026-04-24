@@ -1,4 +1,4 @@
-## Definition of Done
+**Definition of Done**
 
 - [ ] Emails are retrieved automatically
 
