@@ -1,2 +1,3 @@
 
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/4936f144-a431-47ce-9606-21457d613fd4" />
+
+<img width="1280" height="939" alt="2026-04-27 12 31 18" src="https://github.com/user-attachments/assets/6a03ad30-8df2-47d1-b071-e771a4306846" />
