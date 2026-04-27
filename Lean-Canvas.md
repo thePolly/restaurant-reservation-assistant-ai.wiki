@@ -2,4 +2,4 @@
 
 ***
 
-[Link to the Lean Canvas in high resolution](https://github.com/thePolly/restaurant-reservation-assistant-ai/blob/main/Manual%20processing%20of%20reservation%20emails.pdf)
+[Link to the Lean Canvas in high resolution](https://github.com/thePolly/restaurant-reservation-assistant-ai/blob/main/docs/Manual%20processing%20of%20reservation%20emails.pdf)
